@@ -1,1 +1,2 @@
-Welcome to the Hiker-Editor wiki!
+### Как начать разработку
+
